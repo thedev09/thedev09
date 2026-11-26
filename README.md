@@ -12,6 +12,7 @@ DEVloper from Himachal, India. I build algos, web apps, Windows and iPhone apps,
 - **[Printurrr](https://imemyself.dev/printurrr)** - A ground-up rebuild of Printur, built to be trusted with real money.
 - **[Termless](https://termless.imemyself.dev)** - MetaTrader 5 without the terminal. Your MT5 accounts on Linux, with live prices, a trading desk and an API. All three algos trade through it now.
 - **[Ledger](https://ledger.imemyself.dev)** - Private trade journal for me and a few friends. Log a trade in one screen, see it on the chart, get honest stats.
+- **[Wick](https://wick.imemyself.dev)** - Charting app for me and a few friends. Every candle the brokers have, on any timeframe with no bar cap, plus drawing tools, indicators, alerts and multi-chart layouts.
 - **[PropOp](https://imemyself.dev/PropOp)** - Prop firm account manager. Challenges, drawdowns and payouts across every firm.
 
 **Windows apps**
