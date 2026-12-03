@@ -46,6 +46,7 @@ DEVloper from Himachal, India. I build algos, web apps, Windows and iPhone apps,
 - **[Logosmith](https://imemyself.dev/logosmith)** - Icon generator. One logo in, every web, iOS, Android, macOS and Windows icon out.
 - **[Timepass](https://imemyself.dev/timepass)** - Mini game arcade. Reaction time, chimp test, draw a perfect circle. You still can't.
 - **[Piano](https://imemyself.dev/piano)** - A playable keyboard with eight real instruments, from grand piano to harmonium. Type, click or tap to play.
+- **[Mirage](https://imemyself.dev/mirage)** - Your selfie as a drone show over a night lake, or as living ASCII art. It all runs in your browser, the photo is never uploaded.
 - **[Markdown](https://imemyself.dev/md)** - Paste markdown, get a clean rendered view. Math, diagrams, share by link.
 - **[Tax](https://imemyself.dev/tax)** - Indian income tax calculator. Old vs New regime, side by side.
 - Also: **[Draw](https://draw.imemyself.dev)** (whiteboard), **[Send](https://send.imemyself.dev)** (files between devices).
