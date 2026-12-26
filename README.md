@@ -14,6 +14,7 @@ DEVloper from Himachal, India. I build algos, web apps, Windows and iPhone apps,
 - **[Ledger](https://ledger.imemyself.dev)** - Private trade journal for me and a few friends. Log a trade in one screen, see it on the chart, get honest stats.
 - **[Wick](https://wick.imemyself.dev)** - Charting app for me and a few friends. Every candle the brokers have, on any timeframe with no bar cap, plus drawing tools, indicators, alerts and multi-chart layouts.
 - **[PropOp](https://imemyself.dev/PropOp)** - Prop firm account manager. Challenges, drawdowns and payouts across every firm.
+- **PropOut** - Live tracker of prop firm payouts, for me and a few friends. Each one shows up about a second after it hits the blockchain, with stats for each firm.
 
 **Windows apps**
 - **[WinPulse](https://imemyself.dev/winpulse)** - What each app on your PC is using, live. CPU, memory, GPU, disk and network, right from the tray.
@@ -22,8 +23,12 @@ DEVloper from Himachal, India. I build algos, web apps, Windows and iPhone apps,
 - **[WinSpace](https://imemyself.dev/winspace)** - Disk space for Windows. See where your space went, what can safely go, and clear it with Undo.
 
 **iPhone apps**
-- **Labs** - Native versions of dHz, Kepture, Pesa, MeLapse, Dumpstr and dotdev TV, on the same accounts and data as the web. Built for my own phone for now.
-- **Odo** - Car trip app that records every drive by itself. The data never leaves the phone.
+- **[Odo](https://apps.apple.com/app/id6844622467)** - Car trip app that records every drive by itself. Replay the route on the map or share it as a video. Your drives stay on your phone.
+- **[dHz](https://apps.apple.com/app/id6844884700)** - Live radio from around the world. Turn the dial and land on a station somewhere on the planet.
+- **[Kepture](https://apps.apple.com/app/id6849476287)** - The photo diary, on your phone. A nudge at an unexpected time, 60 seconds to take one photo.
+- **[MeLapse](https://apps.apple.com/app/id6849675351)** - The daily selfie, lined up for you. Compare then and now, or turn it all into a video.
+- **[Dumpstr](https://apps.apple.com/app/id6847639819)** - Notes and todos with Home Screen widgets, and saving from any app you can share from.
+- **Labs** - Native versions of Pesa, Wick and dotdev TV that aren't on the App Store yet. Same accounts and data as the web.
 
 **Web apps**
 - **[dotdev TV](https://tv.imemyself.dev)** - Live TV from around the world, thousands of channels by country and genre, with a TV guide.
@@ -39,9 +44,11 @@ DEVloper from Himachal, India. I build algos, web apps, Windows and iPhone apps,
 
 **Bots & Tools**
 - **EW** - Discord bot. Clash of Clans tracking, music, AI chat, live TV and AI voice.
+- **Amy** - One personal memory for Claude and ChatGPT. Start a message with her name and she saves something, or finds it again. Anything private waits for my tap first.
 - **[Farsight](https://status.imemyself.dev)** - Uptime monitor. Watches all my apps and services, alerts me when something breaks, and keeps a public status page.
 - **Orrery** - Server dashboard. Every server at a glance, then everything running on each one: containers, services, traffic, websites, certificates and logs, with alerts when something is off.
 - **[Parchi](https://parchi.imemyself.dev)** - Paste text, code, markdown, links or pictures and get a short link that reads well anywhere.
+- **share** - File drop for me and a few friends. Any file up to 3 GB, one link per send, and videos play right on the page.
 - **[Tools](https://imemyself.dev/tools)** - Everyday utilities for PDFs, images, video, QR codes and text. Everything runs in your browser, nothing gets uploaded.
 - **[Logosmith](https://imemyself.dev/logosmith)** - Icon generator. One logo in, every web, iOS, Android, macOS and Windows icon out.
 - **[Timepass](https://imemyself.dev/timepass)** - Mini game arcade. Reaction time, chimp test, draw a perfect circle. You still can't.
